@@ -4,7 +4,7 @@ D = [{"Nama":"One Ok Rock" , "Agency":"United Talent Agency (UTA)" , "asalnegara
 {"Nama":".Feast" , "Agency":"Rusa Record" , "asalnegara":"Indonesia", "biaya":10000 , "hitsingle":"Peradaban", "durasi":XY+3},
 {"Nama":"One Direction (Reborn)" , "Agency":"Syco Music" , "asalnegara":"Inggris", "biaya":1500000 , "hitsingle":"What Make You Beautiful", "durasi":XY+2},
 {"Nama":"Kendrick Lamar" , "Agency":"Wassarman Music" , "asalnegara":"USA", "biaya":750000 , "hitsingle":"Humble", "durasi":XY+1}]
-
+#ini komentar
 while True :
     print("1. Menampilkan daftar artis & band awal")
     print("2. Menambahkan artis atau band baru ke daftar")
@@ -102,4 +102,5 @@ while True :
         break
     else :
         continue
+
 
